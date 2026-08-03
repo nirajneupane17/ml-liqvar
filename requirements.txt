@@ -1,0 +1,12 @@
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+
+# GARCH(1,1)-t volatility filter
+arch>=6.0
+
+# Only required if re-downloading data live (LOAD_FROM_PANEL = False).
+# The default run uses the archived panel in data/ and does not need this.
+yfinance>=0.2.40

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying working paper, please cite it as below."
+title: "ML-LiqVaR: A Liquidity- and Regime-Aware, Extreme-Value-Calibrated Gradient-Boosting Value-at-Risk Model for US Equity Markets"
+abstract: >-
+  ML-LiqVaR is a composite one-day-ahead 99% Value-at-Risk estimator for US
+  equities that couples a GARCH(1,1)-t volatility filter, a conditional
+  peaks-over-threshold extreme-value tail calibration, and a gradient-boosted
+  quantile-regression layer conditioning on volatility, momentum, liquidity
+  (bid-ask spread), and market regime (VIX).
+type: software
+authors:
+  - family-names: Neupane
+    given-names: Niraj
+    orcid: "https://orcid.org/0009-0003-7026-7026"
+    email: nirajneupane17@gmail.com
+    affiliation: "University of Wisconsin–Madison (MS in Financial Economics)"
+version: "1.0.0"
+date-released: "2026-08-02"
+license: MIT
+url: "https://github.com/nirajneupane17/ml-liqvar"
+repository-code: "https://github.com/nirajneupane17/ml-liqvar"
+keywords:
+  - Value-at-Risk
+  - liquidity risk
+  - extreme value theory
+  - gradient boosting
+  - quantile regression
+  - backtesting
+  - model risk
+  - financial econometrics
+preferred-citation:
+  type: article
+  title: "ML-LiqVaR: A Liquidity- and Regime-Aware, Extreme-Value-Calibrated Gradient-Boosting Value-at-Risk Model for US Equity Markets"
+  authors:
+    - family-names: Neupane
+      given-names: Niraj
+      orcid: "https://orcid.org/0009-0003-7026-7026"
+  year: 2026
+  notes: "Working Paper."
